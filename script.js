@@ -35,7 +35,7 @@ for(let i=0; i<arr.length; i++)
 
 // opertaions
 arr.push(100);
-arr.pop(0);
+arr.pop();
 arr.unshift(100);
 arr.shift();
 arr.splice();
